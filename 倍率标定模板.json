@@ -1,0 +1,8 @@
+{
+  "说明": "离线配置模板。4× 的合成演练阈值按批次单独记录。现场采样和 Z 安全范围确认后，按相机、照明、曝光和倍率独立标定。",
+  "4×": {"operator": "edge_var_ratio", "min_contrast": null, "min_score": null, "z_step": null, "z_layers": null, "site_calibrated": false},
+  "10×": {"operator": null, "min_contrast": null, "min_score": null, "z_step": null, "z_layers": null, "site_calibrated": false},
+  "50×": {"operator": null, "min_contrast": null, "min_score": null, "z_step": null, "z_layers": null, "site_calibrated": false},
+  "100×": {"operator": null, "min_contrast": null, "min_score": null, "z_step": null, "z_layers": null, "site_calibrated": false},
+  "100×评估顺序": "先用传统视觉比较参考 Z 层。记录频繁误选目标区域的条件后，再单独评估模型辅助定位或复核。"
+}
