@@ -22,3 +22,8 @@ python 工具/离线验证.py OfflineTests.test_physical_names_on_reverse_lane O
 ## 实机状态
 
 ROI 接扫代码需要集成到原主工程，并配合显微镜通信后台。实机使用需要厂商驱动、SDK 和重新核准的相机及电机参数。显微镜故障时部分联动验证仍待完成。标定模板中的占位值需实测后填写。
+
+## 贡献说明
+
+拍照、对焦和 ROI 接扫由我开发。
+电机辅助脚本由 [@lanlanyangyang222](https://github.com/lanlanyangyang222) 编写，经作者同意随本仓库发布。
